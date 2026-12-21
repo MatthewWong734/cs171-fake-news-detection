@@ -10,11 +10,11 @@ Binary classification of fake vs. real news articles using two architectures:
 
 | Metric     | BiLSTM  | DistilBERT | Delta  |
 |------------|---------|------------|--------|
-| Accuracy   | 96.27%  | 99.07%     | +2.80% |
-| Precision  | 94.95%  | 98.36%     | +3.41% |
-| Recall     | 97.73%  | 99.80%     | +2.07% |
-| F1-Score   | 96.32%  | 99.07%     | +2.75% |
-| ROC-AUC    | 99.47%  | 99.97%     | +0.50% |
+| Accuracy   | 96.27%  | 98.17%     | +1.86% |
+| Precision  | 95.88%  | 97.98%     | +2.10% |
+| Recall     | 96.64%  | 98.27%     | +1.63% |
+| F1-Score   | 96.26%  | 98.12%     | +1.86% |
+| ROC-AUC    | 99.21%  | 99.74%     | +0.53% |
 
 ## File Structure
 
